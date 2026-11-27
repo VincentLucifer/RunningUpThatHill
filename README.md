@@ -1,5 +1,7 @@
 # Running up that hill
 
+[中文说明：70113 Generative AI](README.zh.md)
+
 Train the best language model you can in **5 minutes on one NVIDIA L4**.
 Score: **bits per byte (bpb)** on a held-out test set. Lower is better.
 
